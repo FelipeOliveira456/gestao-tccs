@@ -1,9 +1,11 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import Inicio from './views/Inicio.vue'
+import Dashboard from './views/Dashboard.vue'
 import Listagem from './views/Listagem.vue'
 
 const routes = [
   { path: '/', component: Inicio, meta: { menu: 'Início', icone: 'bi-house-door', ordem: 0 } },
+  { path: '/dashboard', component: Dashboard, meta: { menu: 'Dashboard', icone: 'bi-bar-chart-line', ordem: 2 } },
   { path: '/alunos', component: Listagem, props: { entidade: 'alunos' }, meta: { menu: 'Alunos', icone: 'bi-person-badge', ordem: 3 } },
   { path: '/professores', component: Listagem, props: { entidade: 'professores' }, meta: { menu: 'Professores', icone: 'bi-person-workspace', ordem: 4 } },
   { path: '/cursos', component: Listagem, props: { entidade: 'cursos' }, meta: { menu: 'Cursos', icone: 'bi-journal-bookmark', ordem: 5 } },
